@@ -14,8 +14,7 @@ Core has below functionalities:
   - When client is already in a room, it could declare it's ready.
 - Game Management
   - After each client in a room is ready, core starts the game automatically.
-    - core just send a 'StartGame' to provider, this msg contains GameName, Custom Game Setting from 'set room'.
-
+    - core just sends a 'StartGame' to provider, this msg contains GameName, Custom Game Setting from 'set room'.
 
 ## provider
 In a word, a provider supports a specific game.
