@@ -22,6 +22,7 @@ In a word, a provider supports a specific game.
 - Until a room with several clients is ready, core sends 'StartGame' to provider.
   - The 'StartGame' contains a list of userID, in following game interation, we use the userID to specify the user.
   - Besides, there is a custom field (grpc.Any) in 'StartGame', it's defined by Provider Dev.
+    - The 'any field' in 'StartGame' is GameSetting. It's designed for optioanl game parameters. e.g. Texas: small blind count. roundTime. Uno: canDoubtDraw4.
   - Provider is responsible for broadcasting 'StartGame' to clients.
     - This should be implemented by 'NotifyMsg', provider sends 'NotifyMsg' to core, and core helps forward it to clients.
     - NotifyMsg also has a custom field, which could be used for custom 'StartGame'. e.g. Texas and uno should send different cards.
