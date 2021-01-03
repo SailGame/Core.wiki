@@ -18,7 +18,7 @@ Core has below functionalities:
 
 ## provider
 In a word, a provider supports a specific game.
-- When the provider starts, it build bi-directional connection with core and sends a 'RegisterMsg' instantly to declare which game it supports.
+- When the provider starts, it builds bi-directional connection with core and sends a 'RegisterMsg' instantly to declare which game it supports.
 - Until a room with several clients is ready, core sends 'StartGame' to provider.
   - The 'StartGame' contains a list of userID, in following game interation, we use the userID to specify the user.
   - Besides, there is a custom field (grpc.Any) in 'StartGame', it's defined by Provider Dev.
